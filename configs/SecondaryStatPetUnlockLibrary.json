@@ -1,0 +1,38 @@
+[
+ {
+  "PetRarity": 0,
+  "NumberOfSecondStats": 1
+ },
+ {
+  "PetRarity": 1,
+  "NumberOfSecondStats": 1
+ },
+ {
+  "PetRarity": 2,
+  "NumberOfSecondStats": 1
+ },
+ {
+  "PetRarity": 3,
+  "NumberOfSecondStats": 2
+ },
+ {
+  "PetRarity": 4,
+  "NumberOfSecondStats": 2
+ },
+ {
+  "PetRarity": 5,
+  "NumberOfSecondStats": 2
+ },
+ {
+  "PetRarity": 6,
+  "NumberOfSecondStats": 2
+ },
+ {
+  "PetRarity": 7,
+  "NumberOfSecondStats": 2
+ },
+ {
+  "PetRarity": 8,
+  "NumberOfSecondStats": 2
+ }
+]

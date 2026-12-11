@@ -1,0 +1,1031 @@
+[
+ {
+  "f100": "AndroidNativeRateUs",
+  "f101": "For rating use the android native popup instead of redirecting to the store. This is here temporarliy because we need to be able to switch it on and off until android fixes it",
+  "f102": "Android Native Popup (temporary)",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "IdleCash",
+  "f101": "Can earn idle currency",
+  "f102": "Idle Cash",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 0,
+       "f3": 8,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Shop",
+  "f101": "Player can buy IAPs and resources",
+  "f102": "Ingame-Shop",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "StarterPackage",
+  "f101": "Player gets starter offers",
+  "f102": "Starter Packages",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "AutoForge",
+  "f101": "Auto Forge unlocked",
+  "f102": "Auto Forge",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Dungeons",
+  "f101": "Dungeons tab is unlocked",
+  "f102": "Dungeons Feature unlocked",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "HammerDungeon",
+  "f101": "Hammer Dungeon unlocked",
+  "f102": "Hammer Dungeon",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillCollection",
+  "f101": "Skill collection unlocked",
+  "f102": "Skills",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillSlot0",
+  "f101": "First skill slot",
+  "f102": "First skill slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillDungeon",
+  "f101": "Dungeon that gives skills currency",
+  "f102": "Skill Ticket Dungeon ",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Pets",
+  "f101": "pets tab",
+  "f102": "Pets",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 2,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PetSlot0",
+  "f101": "First pet slot",
+  "f102": "First pet slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 2,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PetDungeon",
+  "f101": "Dungeon that gives pet currency",
+  "f102": "Eggshells Dungeon",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 2,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "EggStarterOffer",
+  "f101": "Player gets egg starter offer",
+  "f102": "Egg Starter Offer",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 22
+     },
+     "f2": null,
+     "f3": {
+      "f1": {
+       "f1": 86400000
+      },
+      "_type": 4
+     }
+    }
+   ],
+   "f2": null,
+   "f3": [
+    "Pets"
+   ],
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Chat",
+  "f101": "Chat is now unlocked",
+  "f102": "Chat",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 2,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Arena",
+  "f101": "Players compete in leagues",
+  "f102": "Arena",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 2,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillSlot1",
+  "f101": "Second Skill Slot unlocked",
+  "f102": "Second Skill Slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 3,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "TechTree",
+  "f101": "Tech tree is now unlocked",
+  "f102": "Tech Tree",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 3,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PotionDungeon",
+  "f101": "Dungeon that gives tech tree currency",
+  "f102": "Tech Potions Dungeon",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 3,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PetSlot1",
+  "f101": "Second Pet Slot is unlocked",
+  "f102": "Second Pet Slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 3,
+       "f3": 9,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Guilds",
+  "f101": "Guilds feature now unlocked",
+  "f102": "Guilds",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 3,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillSlot2",
+  "f101": "Third Skill Slot now unlocked",
+  "f102": "Third Skill Slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 4,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "AutoHammer1",
+  "f101": "Second Free Auto Hammer now unlocked",
+  "f102": "First Free Auto Hammer",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 4,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PetSlot2",
+  "f101": "Third Pet Slot now unlocked",
+  "f102": "Third Pet Slot",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 5,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "AutoHammer2",
+  "f101": "Third Free Auto Hammer now unlocked",
+  "f102": "Second Free Auto Hammer",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 6,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SwitchWorlds",
+  "f101": "The player is allowed to change his current server",
+  "f102": "Switch Worlds",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": null,
+     "f3": {
+      "f1": {
+       "f1": 0,
+       "f2": 1,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     }
+    },
+    {
+     "f1": {
+      "_type": 22
+     },
+     "f2": null,
+     "f3": {
+      "f1": {
+       "f1": 3600000
+      },
+      "_type": 4
+     }
+    },
+    {
+     "f1": {
+      "_type": 24
+     },
+     "f2": null,
+     "f3": {
+      "f1": 0,
+      "_type": 1
+     }
+    },
+    {
+     "f1": {
+      "_type": 14
+     },
+     "f2": {
+      "f1": 0,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SteppingStones",
+  "f101": "Determines if player has unlocked Stepping Stones event",
+  "f102": "Stepping Stones Unlocked",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 5,
+       "f3": 14,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "ForgeAscension",
+  "f101": "Determines if the player can ascend his forge",
+  "f102": "Can Ascend Forge",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 3
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "MountsAscension",
+  "f101": "Determines if the player can ascend his mounts",
+  "f102": "Can Ascend Mounts",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 9
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "SkillsAscension",
+  "f101": "Determines if the player can ascend his skills",
+  "f102": "Can Ascend Skills",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 8
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "PetsAscension",
+  "f101": "Determines if the player can ascend his pets",
+  "f102": "Can Ascend Pets",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 10
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "AutoForgeStack",
+  "f101": "Auto forge stays active after finding an item and adds to a stack",
+  "f102": "Auto Forge Stack",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 11
+     },
+     "f2": {
+      "f1": 19,
+      "_type": 1
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "GuildMissions",
+  "f101": "Players can participate and start missions within their clan",
+  "f102": "Guild missions are available",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": 0,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "ClanTechTree",
+  "f101": "Shared clan tree that players can donate into to get shared bonuses",
+  "f102": "Clan Tech Tree",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": 0,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "AscensionStarsBonus",
+  "f101": "Bonuses based on the number of ascension stars you collect",
+  "f102": "Ascension Bonuses",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": 0,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "DiscordLink",
+  "f101": "Enables frontend button to start linking",
+  "f102": "Discord Linking Button",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": -1,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "Fairies",
+  "f101": "Enables the Fairies feature",
+  "f102": "Fairies",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "f1": 0,
+      "_type": 2
+     },
+     "f2": {
+      "f1": {
+       "f1": 0,
+       "f2": 9,
+       "f3": 0,
+       "_type": 1
+      },
+      "_type": 7
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ },
+ {
+  "f100": "ChatTranslation",
+  "f101": "Players can translate other players' chat message into their own language",
+  "f102": "Chat Translation",
+  "f103": {
+   "f1": [
+    {
+     "f1": {
+      "_type": 16
+     },
+     "f2": {
+      "f1": 0,
+      "_type": 5
+     },
+     "f3": null
+    }
+   ],
+   "f2": null,
+   "f3": null,
+   "_type": 1000
+  }
+ }
+]

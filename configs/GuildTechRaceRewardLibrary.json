@@ -1,0 +1,72 @@
+[
+ {
+  "Placement": 1,
+  "Rewards": [
+   {
+    "f1": 800,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 2,
+  "Rewards": [
+   {
+    "f1": 300,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 3,
+  "Rewards": [
+   {
+    "f1": 150,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 4,
+  "Rewards": [
+   {
+    "f1": 80,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 5,
+  "Rewards": [
+   {
+    "f1": 40,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 6,
+  "Rewards": [
+   {
+    "f1": 20,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ },
+ {
+  "Placement": 7,
+  "Rewards": [
+   {
+    "f1": 10,
+    "f2": 11,
+    "_type": 1
+   }
+  ]
+ }
+]

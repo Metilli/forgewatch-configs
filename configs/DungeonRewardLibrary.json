@@ -1,0 +1,53 @@
+[
+ {
+  "DungeonType": 0,
+  "CurrencyType": [
+   2,
+   0
+  ],
+  "RewardBase": [
+   60.0,
+   4000.0
+  ],
+  "RewardIncrease": [
+   1.0,
+   100.0
+  ]
+ },
+ {
+  "DungeonType": 1,
+  "CurrencyType": [
+   3
+  ],
+  "RewardBase": [
+   200.0
+  ],
+  "RewardIncrease": [
+   2.0
+  ]
+ },
+ {
+  "DungeonType": 3,
+  "CurrencyType": [
+   4
+  ],
+  "RewardBase": [
+   100.0
+  ],
+  "RewardIncrease": [
+   1.0
+  ]
+ },
+ {
+  "DungeonType": 2,
+  "CurrencyType": [
+   9
+  ],
+  "RewardBase": [
+   200.0
+  ],
+  "RewardIncrease": [
+   0.65
+  ]
+ }
+]

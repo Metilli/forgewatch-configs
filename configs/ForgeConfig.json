@@ -1,0 +1,7 @@
+{
+ "ForgeCost": 1,
+ "FreeForgeUpgrades": 3,
+ "ForgeGemSkipCostPerSecond": 0.0023,
+ "TechTreeGemSkipCostPerSecond": 0.0023,
+ "PetGemSkipCostPerSecond": 0.001
+}

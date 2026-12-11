@@ -1,0 +1,490 @@
+[
+ {
+  "Type": 0,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 1,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 2,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 3,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 4,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 5,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 6,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 7,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 30,
+  "MaxLevel": 20,
+  "PointsPerLevel": 1215,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 35,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 36,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 16,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 17,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 38,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 39,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 40,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 41,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 42,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 43,
+  "MaxLevel": 60,
+  "PointsPerLevel": 135,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 23,
+  "MaxLevel": 2,
+  "PointsPerLevel": 6080,
+  "ValuePerLevel": 9,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 150,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 180,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 181,
+  "MaxLevel": 3,
+  "PointsPerLevel": 4056,
+  "ValuePerLevel": 1,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 100,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 101,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 102,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 103,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 104,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 105,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 106,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 107,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 108,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 109,
+  "MaxLevel": 10,
+  "PointsPerLevel": 243,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 110,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 111,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 112,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 113,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 114,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 115,
+  "MaxLevel": 10,
+  "PointsPerLevel": 405,
+  "ValuePerLevel": 0.04,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 120,
+  "MaxLevel": 100,
+  "PointsPerLevel": 246,
+  "ValuePerLevel": 1,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 121,
+  "MaxLevel": 100,
+  "PointsPerLevel": 246,
+  "ValuePerLevel": 1,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 122,
+  "MaxLevel": 10,
+  "PointsPerLevel": 1622,
+  "ValuePerLevel": 0.01,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 123,
+  "MaxLevel": 10,
+  "PointsPerLevel": 1622,
+  "ValuePerLevel": 0.01,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 124,
+  "MaxLevel": 10,
+  "PointsPerLevel": 1622,
+  "ValuePerLevel": 0.01,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 130,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 131,
+  "MaxLevel": 20,
+  "PointsPerLevel": 304,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 132,
+  "MaxLevel": 10,
+  "PointsPerLevel": 1215,
+  "ValuePerLevel": 0.01,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 160,
+  "MaxLevel": 10,
+  "PointsPerLevel": 973,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 161,
+  "MaxLevel": 10,
+  "PointsPerLevel": 973,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 162,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 163,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 164,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 165,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 166,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 167,
+  "MaxLevel": 10,
+  "PointsPerLevel": 487,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 140,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 141,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 142,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 143,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ },
+ {
+  "Type": 144,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": 1000,
+  "ValuePerInfiniteLevel": 0.01
+ },
+ {
+  "Type": 145,
+  "MaxLevel": 20,
+  "PointsPerLevel": 608,
+  "ValuePerLevel": 0.05,
+  "PointsPerInfiniteLevel": null,
+  "ValuePerInfiniteLevel": null
+ }
+]

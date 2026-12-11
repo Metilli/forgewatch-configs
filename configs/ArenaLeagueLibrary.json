@@ -1,0 +1,42 @@
+[
+ {
+  "LeagueId": 0,
+  "PromotionEnd": 90,
+  "DemotionStart": -1
+ },
+ {
+  "LeagueId": 1,
+  "PromotionEnd": 80,
+  "DemotionStart": -1
+ },
+ {
+  "LeagueId": 2,
+  "PromotionEnd": 50,
+  "DemotionStart": 90
+ },
+ {
+  "LeagueId": 3,
+  "PromotionEnd": 30,
+  "DemotionStart": 80
+ },
+ {
+  "LeagueId": 4,
+  "PromotionEnd": 20,
+  "DemotionStart": 70
+ },
+ {
+  "LeagueId": 5,
+  "PromotionEnd": 20,
+  "DemotionStart": 60
+ },
+ {
+  "LeagueId": 6,
+  "PromotionEnd": 10,
+  "DemotionStart": 40
+ },
+ {
+  "LeagueId": 7,
+  "PromotionEnd": -1,
+  "DemotionStart": 20
+ }
+]
