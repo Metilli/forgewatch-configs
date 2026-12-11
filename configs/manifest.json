@@ -1,0 +1,32 @@
+{
+ "version": 20261211201813,
+ "files": [
+  "AchievementLibrary",
+  "ArenaLeagueLibrary",
+  "ArenaRewardLibrary",
+  "DungeonBaseConfig",
+  "DungeonRewardLibrary",
+  "EggSummonConfig",
+  "FairyUpgradesLibrary",
+  "ForgeConfig",
+  "ForgeUpgradeLibrary",
+  "GuildTechRaceRewardLibrary",
+  "GuildTechTreePositionLibrary",
+  "GuildTechTreeUpgradeLibrary",
+  "GuildTierConfig",
+  "GuildWarConfig",
+  "GuildWarDayConfigLibrary",
+  "GuildWarProgressPassLibrary",
+  "ItemAgeDropChancesLibrary",
+  "ItemBalancingConfig",
+  "ItemLevelBracketsLibrary",
+  "MainGameProgressPassLibrary",
+  "MountSummonConfig",
+  "PlayerSegments",
+  "PvpBaseConfig",
+  "SecondaryStatItemUnlockLibrary",
+  "SecondaryStatLibrary",
+  "SecondaryStatPetUnlockLibrary",
+  "SkillSummonConfig"
+ ]
+}
